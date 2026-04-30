@@ -46,8 +46,6 @@ This project connects to a structured SQLite database (MIG_Cement_Records.db) jo
 - Waste risk rate (high silo fill with low upcoming demand)
 - Pour disruption rate (pour planned but zero consumption recorded)
 
-> **Visualisations included:** Missingness matrix and heatmap confirming data completeness · Boxplots of all numeric features for outlier detection · Top 15 sites by total cement consumption (bar chart, coloured by region) · Regional consumption horizontal bar chart · Top 10 sites by stockout rate and overcapacity rate · KPI comparison bar chart by site behaviour type · Cement type demand share pie chart · Monthly cement demand trend line · SARIMAX forecast vs actual line chart (SITE_001) · Random Forest forecast vs actual line chart (SITE_012) · Feature importances horizontal bar chart
-
 ---
 
 ## 💡 Key Findings and Recommendations
@@ -63,7 +61,3 @@ This project connects to a structured SQLite database (MIG_Cement_Records.db) jo
 **SARIMAX captures weekly seasonality that tree-based models can miss.** The SARIMAX model with a 7-day seasonal order reflects the weekly rhythm of construction site activity. For sites with strong and consistent weekly patterns, SARIMAX provides interpretable forecasts that non-technical stakeholders can act on directly.
 
 **Top 5 sites account for a disproportionate share of total consumption.** These high-volume sites represent the highest return on investment for more granular, site-specific models and tighter delivery scheduling.
-
-
-
-> **Visualisations to add:** Side-by-side MAPE and RMSE bar chart comparing SARIMAX vs Random Forest across multiple sites · Rolling forecast error chart showing model accuracy over time · Heatmap of stockout rate by site and month to identify seasonal risk clusters · Scatter plot of forecast error vs planned pour volume to identify where the model struggles most · Site-level inventory simulation chart showing projected silo levels under the forecast vs actual deliveries
