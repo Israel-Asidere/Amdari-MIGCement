@@ -9,9 +9,9 @@ Midlands Infrastructure Group (MIG) is a UK-based cement and construction servic
 
 ---
 <img width="855" height="378" alt="Image" src="https://github.com/user-attachments/assets/5a3e76e9-866f-40dd-876e-2686f9577a3d" />
-> *Fig. 1 — Random Forest vs Actual*
-<img width="861" height="375" alt="Image" src="https://github.com/user-attachments/assets/4d04067d-cf56-4034-b7ba-90d8b59aec9d" />
 > *Fig. 1 — SARIMAX Forecast vs Actual*
+<img width="861" height="375" alt="Image" src="https://github.com/user-attachments/assets/4d04067d-cf56-4034-b7ba-90d8b59aec9d" />
+> *Fig. 2 — SARIMAX Forecast vs Actual*
 
 ## 📌 Project Overview
 This project connects to a structured SQLite database (MIG_Cement_Records.db) joining an Operations table with a Sites table to produce a unified dataset covering daily cement consumption, planned pours, inventory movements, deliveries, silo capacity, weather conditions, and site behaviour across all MIG sites. A full EDA and data quality pipeline was built before two forecasting models were developed and compared: a **SARIMAX** time series model and a **Random Forest** regression model with extensive feature engineering. Models were evaluated using MAPE (Mean Absolute Percentage Error) and RMSE (Root Mean Squared Error) on an 80/20 train/test split.
